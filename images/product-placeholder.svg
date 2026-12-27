@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+ <defs><linearGradient id="paper" x1="0" y1="0" x2="720" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#eee9df"/><stop offset="1" stop-color="#d4cabb"/></linearGradient><linearGradient id="cloth" x1="200" y1="180" x2="520" y2="730" gradientUnits="userSpaceOnUse"><stop stop-color="#f8f5ed"/><stop offset="1" stop-color="#bcb4a7"/></linearGradient></defs>
+ <rect width="720" height="900" fill="url(#paper)"/><circle cx="530" cy="190" r="125" fill="#c8bba8" opacity=".32"/><path d="M90 750h540" stroke="#a79b8b" opacity=".5"/>
+ <path d="M290 186c0-37 29-66 66-66s66 29 66 66" stroke="#716b60" stroke-width="8" stroke-linecap="round"/>
+ <path d="m270 225-91 74-49 106 81 33 47-75-18 275h244l-18-275 47 75 81-33-49-106-91-74-75 33-75-33Z" fill="url(#cloth)" stroke="#8d8579" stroke-width="5" stroke-linejoin="round"/>
+ <path d="m270 225 75 33 36 75 36-75 75-33M345 258l36 75 36-75M381 333v272" stroke="#a49a8d" stroke-width="3"/>
+ <path d="M218 558h326" stroke="#a49a8d" stroke-width="3" opacity=".7"/>
+ <text x="360" y="722" text-anchor="middle" fill="#5c554a" font-family="Georgia,serif" font-size="38" letter-spacing="7">VELORA</text>
+ <text x="360" y="760" text-anchor="middle" fill="#756d61" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">PRODUCT IMAGE COMING SOON</text>
+</svg>
