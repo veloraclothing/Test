@@ -3,7 +3,7 @@
 
   const CONTACT_EMAIL = "veloraclothing.admin@gmail.com";
   const products = Array.isArray(window.VELORA_PRODUCTS) ? window.VELORA_PRODUCTS.filter((item) => item && typeof item === "object" && item.id) : [];
-  const placeholderImage = "/images/products/product-placeholder.svg";
+  const placeholderImage = "./images/products/product-placeholder.svg";
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 
