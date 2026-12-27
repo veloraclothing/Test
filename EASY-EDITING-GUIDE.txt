@@ -1,0 +1,58 @@
+VELORA CLOTHING — QUICK WEBSITE EDITING GUIDE
+
+NORMAL PRODUCT UPDATES
+----------------------
+For ordinary catalogue edits, you only need to change products.js and add photographs to images/products/.
+
+HOW TO ADD OR CHANGE A PRODUCT PHOTO
+1. Put the photo in images/products/.
+2. Give it a simple filename, for example black-hoodie-front.jpg.
+3. Open products.js.
+4. Find the product and change its image value to:
+   image: "images/products/black-hoodie-front.jpg",
+5. Save and push the change to your connected GitHub branch.
+
+HOW TO CHANGE A PRODUCT
+Edit the product fields in products.js:
+- name: the product name customers see.
+- category: any category, e.g. Hoodies, T-shirts, Trousers, Sets, Knitwear or Accessories.
+- price: a confirmed number, e.g. 39.99. Use null for Price on request.
+- description: confirmed details about the piece.
+- image: exact path to the product photo.
+- tag: a short label such as CORE PIECE or NEW EDIT.
+- availability: wording shown in the product details.
+- colours: colour names and hex codes.
+- sizes: the sizes customers can select.
+
+Filters are created automatically from the categories used in products.js. You do not need to edit the filter buttons in index.html.
+
+HOW TO ADD A PRODUCT
+1. Copy one complete product block in products.js.
+2. Paste it before the final ];
+3. Give it a unique id, for example relaxed-jogger.
+4. Update every field and use the real product photo path.
+5. Check commas and quotation marks, save, then push to GitHub.
+
+PRICING AND ORDERING
+--------------------
+The website is enquiry-led. It does not have online checkout or accept payments. Product enquiries are placed by email and VELORA confirms availability, price, payment instructions and delivery directly with the customer.
+
+CONTACT DETAILS
+---------------
+Email: veloraclothing.admin@gmail.com
+Instagram: https://www.instagram.com/wearvelora.co.uk/
+Facebook: https://www.facebook.com/wearvelora.co.uk
+
+REVIEWS
+-------
+Customer reviews use Cloudflare Pages Functions and a D1 database. Follow the full setup in README.md. New reviews stay pending until approved at /admin/reviews.html. Keep REVIEW_ADMIN_TOKEN private.
+
+IMPORTANT
+---------
+The starter catalogue uses placeholder artwork, not real product photographs. Replace it with genuine VELORA product photos and confirm product descriptions, pricing, sizes and availability before promoting those items. Do not guess garment measurements, shipping costs, dispatch estimates or detailed returns terms.
+
+For normal product edits, do not change script.js, styles.css or the functions folder.
+
+
+BRAND LOGO
+The existing VELORA logo is retained in the site header and footer. Its cropped transparent asset is images/velora-logo-mark.png. Do not replace it unless you intend to change the brand identity.
