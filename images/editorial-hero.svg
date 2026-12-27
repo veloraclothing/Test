@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="40" x2="840" y2="1050" gradientUnits="userSpaceOnUse"><stop stop-color="#e8e1d6"/><stop offset="1" stop-color="#b8a992"/></linearGradient>
+    <linearGradient id="top" x1="280" y1="220" x2="640" y2="770" gradientUnits="userSpaceOnUse"><stop stop-color="#f1eee7"/><stop offset="1" stop-color="#bdb4a5"/></linearGradient>
+    <linearGradient id="trouser" x1="340" y1="680" x2="610" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#343633"/><stop offset="1" stop-color="#171917"/></linearGradient>
+    <linearGradient id="shadow" x1="240" y1="250" x2="630" y2="880" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".44"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="645" cy="252" r="190" fill="#d4c5ae" opacity=".72"/>
+  <circle cx="180" cy="875" r="230" fill="#9e8e79" opacity=".23"/>
+  <path d="M104 0h2v1100h-2zM794 0h2v1100h-2z" fill="#f6f2e9" opacity=".4"/>
+  <!-- editorial figure, intentionally abstract and non-photographic -->
+  <ellipse cx="466" cy="1048" rx="242" ry="31" fill="#5a534a" opacity=".19"/>
+  <path d="M402 131c-3-42 24-76 65-79 42-4 74 27 75 68 1 48-25 91-67 94-42 3-70-36-73-83Z" fill="#957a63"/>
+  <path d="M431 203c13 27 16 48 10 73l-82 52 48 76 187-18 39-73-91-43c-8-20-10-43-7-68l-104 1Z" fill="#ab9078"/>
+  <path d="M356 291c-47 20-88 56-110 112l-61 176c-8 23 4 48 27 56 23 8 48-5 55-28l65-156 62-50 80 24 92-40 65 192c8 22 32 35 55 27 23-8 35-33 27-56l-73-211c-17-48-55-82-103-103l-63 71-58-4-60-70Z" fill="url(#top)" stroke="#8b8378" stroke-width="3"/>
+  <path d="m353 295 111 174 78-171 57 18-63 193-91 54-110-49-41-185 59-34Z" fill="#d4ccbf" opacity=".72"/>
+  <path d="M464 467c-8 27-7 59 2 90" stroke="#8c857b" stroke-width="3" stroke-linecap="round"/>
+  <path d="m331 623 141 52 147-70 4 126-66 332H431l-25-313-57 313H235l67-357 29-83Z" fill="url(#trouser)"/>
+  <path d="m472 675 14 380M403 738l15 294M618 732l-46 302" stroke="#74736b" stroke-width="3" opacity=".45"/>
+  <path d="M348 625c51 30 106 40 160 30 48-8 79-25 111-48" stroke="#1c1d1a" stroke-width="8"/>
+  <path d="M302 337c49 13 84 54 96 107M580 341c-36 15-66 51-82 99" stroke="url(#shadow)" stroke-width="20"/>
+  <path d="M710 610h82M751 570v81" stroke="#f2eee6" stroke-width="2" opacity=".65"/>
+  <text x="67" y="83" fill="#524a40" font-family="Georgia,serif" font-size="17" letter-spacing="5">VELORA / 001</text>
+  <text x="67" y="1030" fill="#f0ebe2" font-family="Arial,sans-serif" font-size="11" letter-spacing="3">EVERYDAY, ELEVATED.</text>
+</svg>
