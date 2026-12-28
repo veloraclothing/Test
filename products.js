@@ -25,10 +25,10 @@ window.VELORA_PRODUCTS = [
     sizes: ["XS", "S", "M", "L", "XL", "XXL"]
   },
   {
-    id: "everyday-tee",
-    name: "The Everyday Tee",
+    id: "core-tee",
+    name: "Velora Core Tee",
     category: "T-shirts",
-    price: null,
+    price: 18.99,
     description: "A considered everyday staple. Contact VELORA to enquire about available colours, sizing and ordering.",
     image: "images/products/product-placeholder.svg",
     tag: "NEW ARRIVAL",
