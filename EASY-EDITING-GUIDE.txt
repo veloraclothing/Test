@@ -56,3 +56,27 @@ For normal product edits, do not change script.js, styles.css or the functions f
 
 BRAND LOGO
 The existing VELORA logo is retained in the site header and footer. Its cropped transparent asset is images/velora-logo-mark.png. Do not replace it unless you intend to change the brand identity.
+
+ANNOUNCEMENT AND MOVING BANNER — EASY EDIT
+------------------------------------------
+Open site-content.js to edit the top announcement bar and the moving ticker.
+- announcementText changes the top scrolling/announcement message.
+- announcementLinkText changes the link wording in the announcement bar.
+- tickerItems controls the phrases in the moving banner.
+To add a ticker phrase, copy one quoted line inside tickerItems and add a comma
+after the previous line. Keep the quote marks and brackets.
+You do not need to edit index.html, script.js or styles.css for these text changes.
+
+VELORA CORE TEE COLOUR PHOTOS
+-----------------------------
+The eight supplied photos are saved in images/products/:
+- velora-core-tee-burgundy.webp
+- velora-core-tee-red.webp
+- velora-core-tee-marl-grey.webp
+- velora-core-tee-cream.webp
+- velora-core-tee-black.webp
+- velora-core-tee-white.webp
+- velora-core-tee-blue.webp
+- velora-core-tee-navy.webp
+
+The Core Tee size options are XS, S, M, L and XL.

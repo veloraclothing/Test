@@ -7,6 +7,25 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 
+  // Editable announcement and moving ticker content lives in site-content.js.
+  const siteContent = window.VELORA_SITE_CONTENT || {};
+  const announcement = $(".announcement-bar p");
+  const announcementLink = $(".announcement-bar a");
+  if (announcement && siteContent.announcementText) announcement.textContent = siteContent.announcementText;
+  if (announcementLink && siteContent.announcementLinkText) announcementLink.textContent = siteContent.announcementLinkText;
+  const tickerTrack = $(".ticker-track");
+  if (tickerTrack && Array.isArray(siteContent.tickerItems) && siteContent.tickerItems.length) {
+    tickerTrack.replaceChildren();
+    const items = [...siteContent.tickerItems, ...siteContent.tickerItems];
+    items.forEach((label, index) => {
+      const item = createElement("span", "", label);
+      tickerTrack.append(item);
+      const separator = createElement("b", "", "✳");
+      separator.setAttribute("aria-hidden", "true");
+      tickerTrack.append(separator);
+    });
+  }
+
   const productGrid = $("#productGrid");
   const productFilters = $("#productFilters");
   const productCount = $("#productCount");
@@ -141,6 +160,14 @@
       swatch.setAttribute("aria-pressed", String(index === selectedColourIndex));
       swatch.addEventListener("click", () => {
         selectedColourIndex = index;
+        const chosen = colours[selectedColourIndex];
+        if (chosen && chosen.image) {
+          modalImage.dataset.fallbackApplied = "";
+          modalImage.src = chosen.image;
+        } else if (activeProduct && activeProduct.image) {
+          modalImage.dataset.fallbackApplied = "";
+          modalImage.src = activeProduct.image;
+        }
         renderDialogOptions();
       });
       modalSwatches.append(swatch);
@@ -179,7 +206,8 @@
     $("#modalAvailability").textContent = product.availability || "Please enquire for availability.";
     modalImage.alt = `${product.name || "VELORA"} product preview`;
     modalImage.dataset.fallbackApplied = "";
-    modalImage.src = product.image || placeholderImage;
+    const firstColour = Array.isArray(product.colours) ? product.colours[0] : null;
+    modalImage.src = (firstColour && firstColour.image) || product.image || placeholderImage;
     renderDialogOptions();
     if (typeof productDialog.showModal === "function") {
       productDialog.showModal();

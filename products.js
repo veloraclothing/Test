@@ -29,16 +29,21 @@ window.VELORA_PRODUCTS = [
     name: "Velora Core Tee",
     category: "T-shirts",
     price: 18.99,
-    description: "A considered everyday staple. Contact VELORA to enquire about available colours, sizing and ordering.",
-    image: "images/products/product-placeholder.svg",
-    tag: "NEW ARRIVAL",
-    availability: "Available",
+    description: "A considered everyday staple with understated VELORA chest branding. Choose your colour and size, then enquire directly with VELORA.",
+    image: "images/products/velora-core-tee-burgundy.webp",
+    tag: "CORE COLLECTION",
+    availability: "Available by enquiry",
     colours: [
-      { name: "White", hex: "#f5f3ed" },
-      { name: "Black", hex: "#191919" },
-      { name: "Sand", hex: "#c9bba7" }
+      { name: "Burgundy", hex: "#70263e", image: "images/products/velora-core-tee-burgundy.webp" },
+      { name: "Red", hex: "#d71930", image: "images/products/velora-core-tee-red.webp" },
+      { name: "Marl Grey", hex: "#aaa9a6", image: "images/products/velora-core-tee-marl-grey.webp" },
+      { name: "Cream", hex: "#eee6cd", image: "images/products/velora-core-tee-cream.webp" },
+      { name: "Black", hex: "#171717", image: "images/products/velora-core-tee-black.webp" },
+      { name: "White", hex: "#f7f7f4", image: "images/products/velora-core-tee-white.webp" },
+      { name: "Blue", hex: "#1456a4", image: "images/products/velora-core-tee-blue.webp" },
+      { name: "Navy", hex: "#202944", image: "images/products/velora-core-tee-navy.webp" }
     ],
-    sizes: ["XS", "S", "M", "L", "XL", "XXL"]
+    sizes: ["XS", "S", "M", "L", "XL"]
   },
   {
     id: "form-tracksuit",

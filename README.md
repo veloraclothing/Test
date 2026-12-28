@@ -93,3 +93,19 @@ After each update, verify:
 - `/admin/reviews.html` requires the admin token before pending reviews can be loaded.
 
 If a deployment fails, open the failed deployment in **Deployments → View build** and inspect the first error in the build log. This project has no npm dependencies and should not need `npm install`.
+
+## 7. VELORA Core Tee colour images and editable banners
+
+The Core Tee product has eight colour options. Each colour entry in `products.js`
+contains its own `image` path, and selecting a colour in the product dialog updates
+the displayed product photograph. The supplied colour images are stored in
+`images/products/velora-core-tee-*.webp`.
+
+For routine banner wording changes, edit `site-content.js`:
+- `announcementText` — top announcement message.
+- `announcementLinkText` — announcement link wording.
+- `tickerItems` — phrases repeated in the moving ticker.
+
+This keeps ordinary banner text edits separate from `index.html`, `script.js` and
+`styles.css`. Product names, prices, descriptions, sizes and colour image paths
+remain editable in `products.js`.
